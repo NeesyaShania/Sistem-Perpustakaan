@@ -1,0 +1,8 @@
+export default function LogoutButton() {
+  const handleLogout = () => {
+    localStorage.clear();
+    window.location.href = "/login";
+  };
+
+  return <button onClick={handleLogout}>Logout</button>;
+}
